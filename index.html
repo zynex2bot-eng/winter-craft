@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>WINTER-CRAFT</title>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="hud" hidden>
+  <div id="stats"></div>
+  <div><button data-a="mute" class="mute">Sound on</button> <button data-a="pause">Pause</button></div>
+</div>
+<div id="toast"></div>
+<div id="touch" hidden>
+  <div id="stick"><i></i></div>
+  <button id="sprint">Sprint</button><button id="jump">Jump</button>
+</div>
+<div id="screen">
+  <section id="menu">
+    <h1>WINTER-CRAFT</h1>
+    <p>Leave the village, cross the frozen sky path and reach the golden summit.</p>
+    <button data-a="continue" id="continue">Continue</button>
+    <button data-a="new">New game</button>
+    <button data-a="settings">Settings</button>
+    <small id="best"></small>
+  </section>
+  <section id="pause" hidden>
+    <h2>Paused</h2>
+    <button data-a="resume">Resume</button>
+    <button data-a="respawn">Return to checkpoint</button>
+    <button data-a="settings">Settings</button>
+    <button data-a="menu">Main menu</button>
+  </section>
+  <section id="settings" hidden>
+    <h2>Settings</h2>
+    <label>Camera<select id="camera"><option value="third">Third person</option><option value="first">First person</option></select></label>
+    <label>Music<input type="checkbox" id="music"></label>
+    <label>Sound effects<input type="checkbox" id="sfx"></label>
+    <label>Look speed<input type="range" id="sens" min="0.4" max="2" step="0.1"></label>
+    <label>Shadows<input type="checkbox" id="shadows"></label>
+    <button data-a="mute" class="mute">Sound on</button>
+    <button data-a="back">Back</button>
+  </section>
+  <section id="finish" hidden>
+    <h2>Summit reached!</h2>
+    <p id="result"></p>
+    <button data-a="new">Play again</button>
+    <button data-a="menu">Main menu</button>
+  </section>
+  <small class="help">WASD move, mouse look, Space jump, Shift sprint, V camera, M mute, Esc pause</small>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

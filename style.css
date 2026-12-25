@@ -1,0 +1,22 @@
+*{box-sizing:border-box;margin:0;user-select:none;-webkit-user-select:none}
+[hidden]{display:none!important}
+body{overflow:hidden;background:#9fc6e8;color:#f4fbff;font:500 17px "Pixelify Sans",system-ui,sans-serif;touch-action:none}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+button,select{font:inherit;color:#fff;background:#3978a8;border:3px solid;border-color:#9ed4f5 #173f62 #173f62 #9ed4f5;padding:10px 16px;cursor:pointer}
+button:hover{background:#4a91c6}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ffd76a}
+#screen{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;background:#0b274466;overflow:auto;padding:16px}
+section{width:min(400px,92vw);display:grid;gap:10px;text-align:center;background:#102f4ee8;padding:22px;border:4px solid #d9f2ff;border-top-width:14px;box-shadow:0 10px 0 #0006}
+h1{white-space:nowrap;font-size:clamp(30px,9vw,48px);text-shadow:4px 4px 0 #3978a8}
+label{display:flex;justify-content:space-between;align-items:center;text-align:left}
+input[type=checkbox]{width:24px;height:24px}
+.help{margin-top:18px;text-align:center;text-shadow:1px 1px 2px #000}
+#hud{position:fixed;left:0;right:0;top:env(safe-area-inset-top,0px);display:flex;justify-content:space-between;align-items:start;gap:8px;padding:10px;pointer-events:none;text-shadow:2px 2px 0 #123}
+#hud button{pointer-events:auto;padding:6px 10px}
+#stats{background:#102f4ebb;padding:8px 12px;white-space:pre-line}
+#toast{position:fixed;top:24%;width:100%;text-align:center;font-size:30px;text-shadow:3px 3px 0 #173f62;pointer-events:none}
+#stick{position:fixed;left:24px;bottom:32px;width:130px;height:130px;border-radius:50%;background:#fff3;border:3px solid #fff8;touch-action:none}
+#stick i{position:absolute;left:37px;top:37px;width:50px;height:50px;background:#fffc;pointer-events:none}
+#jump,#sprint{position:fixed;right:20px;bottom:32px;width:88px;height:88px;touch-action:none}
+#sprint{right:122px;bottom:20px;width:76px;height:64px}
+#sprint.on{background:#d99a24}
